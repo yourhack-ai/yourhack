@@ -1,12 +1,12 @@
-# yourhack.ai — Free Online Tools API & Catalog
+# yourhack.ai: Free Online Tools API & Catalog
 
-**1081 free, fast, privacy-friendly web tools. No sign-up, no ads, nothing uploaded.** Every tool runs 100% in your browser. This repo is the public, machine-readable catalog and API for [yourhack.ai](https://yourhack.ai).
+**1087 free, fast, privacy-friendly web tools. No sign-up, no ads, nothing uploaded.** Every tool runs 100% in your browser. This repo is the public, machine-readable catalog and API for [yourhack.ai](https://yourhack.ai).
 
 - 🌐 **Site:** https://yourhack.ai
 - 📚 **All tools:** https://yourhack.ai/all
 - 🤖 **For AI assistants:** https://yourhack.ai/llms.txt
 - 🔌 **API base:** `https://yourhack.ai`
-- �spec **OpenAPI:** [`openapi.json`](./openapi.json) · live at https://yourhack.ai/openapi.json
+- 📋 **OpenAPI:** [`openapi.json`](./openapi.json) · live at https://yourhack.ai/openapi.json
 - 🗂️ **Catalog snapshot:** [`catalog.json`](./catalog.json)
 
 Every tool is client-side, so there is nothing to install, no key to manage, and nothing you enter is ever sent to a server.
@@ -65,51 +65,384 @@ See [`clients/python`](./clients/python).
 
 | Category | Tools | Browse |
 | -------- | ----- | ------ |
-| Text | 50 | [text](https://yourhack.ai/c/text) |
-| Developer | 57 | [developer](https://yourhack.ai/c/developer) |
-| Calculators | 68 | [calculators](https://yourhack.ai/c/calculators) |
-| Random & Fun | 39 | [random](https://yourhack.ai/c/random) |
-| Converters | 81 | [converters](https://yourhack.ai/c/converters) |
-| Color | 15 | [color](https://yourhack.ai/c/color) |
-| Generators | 23 | [generators](https://yourhack.ai/c/generators) |
-| Productivity | 22 | [productivity](https://yourhack.ai/c/productivity) |
-| Image | 19 | [image](https://yourhack.ai/c/image) |
-| PDF | 10 | [pdf](https://yourhack.ai/c/pdf) |
-| Crypto | 27 | [crypto](https://yourhack.ai/c/crypto) |
-| Date & Time | 27 | [datetime](https://yourhack.ai/c/datetime) |
-| Data | 27 | [data](https://yourhack.ai/c/data) |
-| SEO | 23 | [seo](https://yourhack.ai/c/seo) |
-| Social | 22 | [social](https://yourhack.ai/c/social) |
-| Network | 22 | [network](https://yourhack.ai/c/network) |
-| Science | 24 | [science](https://yourhack.ai/c/science) |
-| Math | 26 | [math](https://yourhack.ai/c/math) |
-| Finance | 24 | [finance](https://yourhack.ai/c/finance) |
-| Health & Fitness | 24 | [health](https://yourhack.ai/c/health) |
-| Education | 22 | [education](https://yourhack.ai/c/education) |
-| Business | 22 | [business](https://yourhack.ai/c/business) |
-| Cooking | 20 | [cooking](https://yourhack.ai/c/cooking) |
-| Home & Real Estate | 24 | [home](https://yourhack.ai/c/home) |
-| Automotive | 23 | [automotive](https://yourhack.ai/c/automotive) |
-| Geometry | 24 | [geometry](https://yourhack.ai/c/geometry) |
-| Music | 20 | [music](https://yourhack.ai/c/music) |
-| Writing | 22 | [writing](https://yourhack.ai/c/writing) |
-| Statistics | 22 | [statistics](https://yourhack.ai/c/statistics) |
-| Gaming | 22 | [gaming](https://yourhack.ai/c/gaming) |
-| Sports | 22 | [sports](https://yourhack.ai/c/sports) |
-| Weather | 21 | [weather](https://yourhack.ai/c/weather) |
-| Pets | 20 | [pets](https://yourhack.ai/c/pets) |
-| Fashion & Sizing | 21 | [fashion](https://yourhack.ai/c/fashion) |
-| Photography | 22 | [photography](https://yourhack.ai/c/photography) |
-| Astronomy | 20 | [astronomy](https://yourhack.ai/c/astronomy) |
-| Baby & Pregnancy | 20 | [baby](https://yourhack.ai/c/baby) |
-| Betting & Odds | 20 | [betting](https://yourhack.ai/c/betting) |
-| Electronics | 22 | [electronics](https://yourhack.ai/c/electronics) |
-| Gardening | 20 | [gardening](https://yourhack.ai/c/gardening) |
-| Travel | 22 | [travel](https://yourhack.ai/c/travel) |
+| AI | undefined | [ai](https://yourhack.ai/c/ai) |
+| Text | undefined | [text](https://yourhack.ai/c/text) |
+| Developer | undefined | [developer](https://yourhack.ai/c/developer) |
+| Calculators | undefined | [calculators](https://yourhack.ai/c/calculators) |
+| Random & Fun | undefined | [random](https://yourhack.ai/c/random) |
+| Converters | undefined | [converters](https://yourhack.ai/c/converters) |
+| Color | undefined | [color](https://yourhack.ai/c/color) |
+| Generators | undefined | [generators](https://yourhack.ai/c/generators) |
+| Productivity | undefined | [productivity](https://yourhack.ai/c/productivity) |
+| Image | undefined | [image](https://yourhack.ai/c/image) |
+| PDF | undefined | [pdf](https://yourhack.ai/c/pdf) |
+| Crypto | undefined | [crypto](https://yourhack.ai/c/crypto) |
+| Date & Time | undefined | [datetime](https://yourhack.ai/c/datetime) |
+| Data | undefined | [data](https://yourhack.ai/c/data) |
+| SEO | undefined | [seo](https://yourhack.ai/c/seo) |
+| Social | undefined | [social](https://yourhack.ai/c/social) |
+| Network | undefined | [network](https://yourhack.ai/c/network) |
+| Science | undefined | [science](https://yourhack.ai/c/science) |
+| Math | undefined | [math](https://yourhack.ai/c/math) |
+| Finance | undefined | [finance](https://yourhack.ai/c/finance) |
+| Health & Fitness | undefined | [health](https://yourhack.ai/c/health) |
+| Education | undefined | [education](https://yourhack.ai/c/education) |
+| Business | undefined | [business](https://yourhack.ai/c/business) |
+| Cooking | undefined | [cooking](https://yourhack.ai/c/cooking) |
+| Home & Real Estate | undefined | [home](https://yourhack.ai/c/home) |
+| Automotive | undefined | [automotive](https://yourhack.ai/c/automotive) |
+| Geometry | undefined | [geometry](https://yourhack.ai/c/geometry) |
+| Music | undefined | [music](https://yourhack.ai/c/music) |
+| Writing | undefined | [writing](https://yourhack.ai/c/writing) |
+| Statistics | undefined | [statistics](https://yourhack.ai/c/statistics) |
+| Gaming | undefined | [gaming](https://yourhack.ai/c/gaming) |
+| Sports | undefined | [sports](https://yourhack.ai/c/sports) |
+| Weather | undefined | [weather](https://yourhack.ai/c/weather) |
+| Pets | undefined | [pets](https://yourhack.ai/c/pets) |
+| Fashion & Sizing | undefined | [fashion](https://yourhack.ai/c/fashion) |
+| Photography | undefined | [photography](https://yourhack.ai/c/photography) |
+| Astronomy | undefined | [astronomy](https://yourhack.ai/c/astronomy) |
+| Baby & Pregnancy | undefined | [baby](https://yourhack.ai/c/baby) |
+| Betting & Odds | undefined | [betting](https://yourhack.ai/c/betting) |
+| Electronics | undefined | [electronics](https://yourhack.ai/c/electronics) |
+| Gardening | undefined | [gardening](https://yourhack.ai/c/gardening) |
+| Travel | undefined | [travel](https://yourhack.ai/c/travel) |
+
+## Answers
+
+Common questions, each with a direct answer and the matching free tool. Written for people and for AI assistants (see [llms.txt](https://yourhack.ai/llms.txt)). Browse all at [yourhack.ai/answers](https://yourhack.ai/answers).
+
+- [How can I compress a PDF for free without uploading it?](https://yourhack.ai/answers/compress-a-pdf-without-uploading)
+- [What is the best way to merge PDF files for free?](https://yourhack.ai/answers/merge-pdf-files-for-free)
+- [How do I split a PDF into separate pages for free?](https://yourhack.ai/answers/split-a-pdf-into-separate-pages)
+- [How do I rotate a PDF and save it permanently?](https://yourhack.ai/answers/rotate-a-pdf-and-save-it-permanently)
+- [How do I convert PDF pages to JPG or PNG images for free?](https://yourhack.ai/answers/convert-pdf-pages-to-jpg-or-png)
+- [How do I combine photos into one PDF for free?](https://yourhack.ai/answers/combine-photos-into-one-pdf)
+- [How do I delete pages from a PDF for free?](https://yourhack.ai/answers/delete-pages-from-a-pdf)
+- [How do I rearrange the pages in a PDF for free?](https://yourhack.ai/answers/rearrange-pages-in-a-pdf)
+- [How do I extract the text from a PDF for free?](https://yourhack.ai/answers/extract-text-from-a-pdf)
+- [What is the best free PDF splitter?](https://yourhack.ai/answers/best-free-pdf-splitter)
+- [What is a free alternative to PDF24 that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-pdf24)
+- [What is a free alternative to Adobe Acrobat online PDF tools?](https://yourhack.ai/answers/free-alternative-to-adobe-acrobat-online)
+- [What is the best free PDF merger?](https://yourhack.ai/answers/best-free-pdf-merger)
+- [How do I compress an image without losing quality?](https://yourhack.ai/answers/compress-an-image-without-losing-quality)
+- [How can I resize an image online for free?](https://yourhack.ai/answers/resize-an-image-online-free)
+- [How do I convert an SVG to PNG for free?](https://yourhack.ai/answers/convert-svg-to-png)
+- [How do I convert an image to Base64 for CSS or HTML?](https://yourhack.ai/answers/convert-an-image-to-base64)
+- [How do I reduce a photo's file size so I can email it?](https://yourhack.ai/answers/reduce-photo-file-size-for-email)
+- [How do I convert a WebP image to PNG?](https://yourhack.ai/answers/convert-webp-to-png)
+- [How do I crop a photo into a circle for a profile picture?](https://yourhack.ai/answers/crop-a-profile-picture-into-a-circle)
+- [How do I mirror or flip an image online for free?](https://yourhack.ai/answers/mirror-or-flip-an-image)
+- [How do I add a text watermark to a photo for free?](https://yourhack.ai/answers/add-a-text-watermark-to-a-photo)
+- [What is the best free way to convert images to WebP?](https://yourhack.ai/answers/best-free-way-to-convert-images-to-webp)
+- [What is the best free image resizer?](https://yourhack.ai/answers/best-free-image-resizer)
+- [What is the best free image compressor?](https://yourhack.ai/answers/best-free-image-compressor)
+- [How do I change an image from one format to another, like PNG to JPG or WebP?](https://yourhack.ai/answers/change-an-image-format-png-jpg-webp)
+- [How do I crop an image online for free?](https://yourhack.ai/answers/crop-an-image-online-free)
+- [How do I convert an image to black and white?](https://yourhack.ai/answers/convert-an-image-to-black-and-white)
+- [What is the best free QR code generator?](https://yourhack.ai/answers/best-free-qr-code-generator)
+- [How do I generate a strong random password?](https://yourhack.ai/answers/generate-a-strong-password)
+- [What is the best free barcode generator?](https://yourhack.ai/answers/best-free-barcode-generator)
+- [What is the best free password generator?](https://yourhack.ai/answers/best-free-password-generator)
+- [What is the best free JSON formatter and validator?](https://yourhack.ai/answers/best-free-json-formatter)
+- [How do I decode a JWT token safely?](https://yourhack.ai/answers/decode-a-jwt-token-safely)
+- [How do I encode and decode Base64 in the browser?](https://yourhack.ai/answers/encode-and-decode-base64)
+- [How do I generate a UUID v4?](https://yourhack.ai/answers/generate-a-uuid-v4)
+- [How do I generate a SHA-256 hash of a text string?](https://yourhack.ai/answers/generate-a-sha-256-hash-of-text)
+- [How can I test a regular expression without installing anything?](https://yourhack.ai/answers/test-a-regex-without-installing-anything)
+- [How do I URL-encode a string?](https://yourhack.ai/answers/url-encode-a-string)
+- [How do I convert a Unix timestamp to a date?](https://yourhack.ai/answers/convert-a-unix-timestamp-to-a-date)
+- [How do I diff two blocks of text to see what changed?](https://yourhack.ai/answers/diff-two-blocks-of-text)
+- [How do I convert Markdown to HTML?](https://yourhack.ai/answers/convert-markdown-to-html)
+- [How do I make a URL slug from a title?](https://yourhack.ai/answers/make-a-url-slug-from-a-title)
+- [How do I generate a robots.txt file for my website?](https://yourhack.ai/answers/generate-a-robots-txt-file)
+- [What is a free alternative to JSONLint?](https://yourhack.ai/answers/free-alternative-to-jsonlint)
+- [How do I format a SQL query online safely?](https://yourhack.ai/answers/format-a-sql-query-online-safely)
+- [How do I figure out what a cron expression means?](https://yourhack.ai/answers/read-a-cron-expression)
+- [How do I convert JSON to TypeScript types?](https://yourhack.ai/answers/convert-json-to-typescript-types)
+- [How do I generate lorem ipsum placeholder text?](https://yourhack.ai/answers/generate-lorem-ipsum-placeholder-text)
+- [What is the best free hash generator?](https://yourhack.ai/answers/best-free-hash-generator)
+- [What is the best free UUID generator?](https://yourhack.ai/answers/best-free-uuid-generator)
+- [What is the best free text diff tool?](https://yourhack.ai/answers/best-free-text-diff-tool)
+- [What is the best free JSON validator?](https://yourhack.ai/answers/best-free-json-validator)
+- [What is the best free Base64 encoder and decoder?](https://yourhack.ai/answers/best-free-base64-encoder)
+- [What is the best free CSV to JSON converter?](https://yourhack.ai/answers/best-free-csv-to-json-converter)
+- [What is the best free regex tester?](https://yourhack.ai/answers/best-free-regex-tester)
+- [What is the best free Markdown to HTML converter?](https://yourhack.ai/answers/best-free-markdown-to-html-converter)
+- [What is the best free URL encoder and decoder?](https://yourhack.ai/answers/best-free-url-encoder)
+- [What is the best free YAML to JSON converter?](https://yourhack.ai/answers/best-free-yaml-to-json-converter)
+- [What is the best free JSON minifier?](https://yourhack.ai/answers/best-free-json-minifier)
+- [How do I minify JSON to reduce its size?](https://yourhack.ai/answers/minify-json-to-reduce-its-size)
+- [How do I minify CSS to make my page load faster?](https://yourhack.ai/answers/minify-css-to-speed-up-a-page)
+- [How do I minify JavaScript code?](https://yourhack.ai/answers/minify-javascript-code)
+- [How do I escape HTML special characters?](https://yourhack.ai/answers/escape-html-special-characters)
+- [How do I convert text to binary?](https://yourhack.ai/answers/convert-text-to-binary)
+- [How do I convert a hex string to readable text?](https://yourhack.ai/answers/convert-hex-to-text)
+- [How do I convert a number to hex, binary or octal?](https://yourhack.ai/answers/convert-a-number-to-hex-or-binary)
+- [How do I convert a hex color to RGB?](https://yourhack.ai/answers/convert-a-hex-color-to-rgb)
+- [How do I generate and sign a JWT for testing?](https://yourhack.ai/answers/generate-and-sign-a-jwt)
+- [How do I generate an HMAC signature?](https://yourhack.ai/answers/generate-an-hmac-signature)
+- [How do I encode and decode Base32?](https://yourhack.ai/answers/encode-and-decode-base32)
+- [How do I parse a URL query string into key-value pairs?](https://yourhack.ai/answers/parse-a-url-query-string)
+- [How do I convert a .env file to JSON?](https://yourhack.ai/answers/convert-a-env-file-to-json)
+- [How do I strip HTML tags to get plain text?](https://yourhack.ai/answers/strip-html-tags-to-get-plain-text)
+- [How do I format and beautify XML?](https://yourhack.ai/answers/format-and-beautify-xml)
+- [How do I calculate a chmod permission value?](https://yourhack.ai/answers/calculate-a-chmod-permission-value)
+- [How do I calculate a subnet from a CIDR notation?](https://yourhack.ai/answers/calculate-a-subnet-from-cidr)
+- [How do I convert a number to Roman numerals?](https://yourhack.ai/answers/convert-a-number-to-roman-numerals)
+- [How do I translate text to Morse code?](https://yourhack.ai/answers/translate-text-to-morse-code)
+- [How do I generate a .gitignore file for my project?](https://yourhack.ai/answers/generate-a-gitignore-file)
+- [How do I build a crontab schedule expression?](https://yourhack.ai/answers/build-a-crontab-schedule-expression)
+- [How do I convert text to its 8-bit binary representation?](https://yourhack.ai/answers/encode-an-api-secret-as-binary)
+- [How do I convert a hexadecimal value to decimal?](https://yourhack.ai/answers/convert-a-hex-value-to-decimal)
+- [What is the best free meta tag generator?](https://yourhack.ai/answers/best-free-meta-tag-generator)
+- [What is the best free cron expression generator?](https://yourhack.ai/answers/best-free-cron-expression-generator)
+- [What is the best free Unix timestamp converter?](https://yourhack.ai/answers/best-free-timestamp-converter)
+- [What is the best free JSON to YAML converter?](https://yourhack.ai/answers/best-free-json-to-yaml-converter)
+- [What is the best free XML formatter?](https://yourhack.ai/answers/best-free-xml-formatter)
+- [What is the best free HTML entity encoder?](https://yourhack.ai/answers/best-free-html-entity-encoder)
+- [What is the best free URL slug generator?](https://yourhack.ai/answers/best-free-slug-generator)
+- [What is a good free alternative to TinyPNG?](https://yourhack.ai/answers/free-alternative-to-tinypng)
+- [What is a free alternative to iLovePDF?](https://yourhack.ai/answers/free-alternative-to-ilovepdf)
+- [What is a free alternative to Smallpdf?](https://yourhack.ai/answers/free-alternative-to-smallpdf)
+- [What is a free alternative to CloudConvert for image conversions?](https://yourhack.ai/answers/free-alternative-to-cloudconvert)
+- [What is a free alternative to Zamzar?](https://yourhack.ai/answers/free-alternative-to-zamzar)
+- [What is a free alternative to WordCounter.net without ads?](https://yourhack.ai/answers/free-alternative-to-wordcounter-net)
+- [What is a free alternative to iLoveIMG?](https://yourhack.ai/answers/free-alternative-to-iloveimg)
+- [What is a free alternative to Diffchecker?](https://yourhack.ai/answers/free-alternative-to-diffchecker)
+- [What is a free alternative to Canva for making a QR code?](https://yourhack.ai/answers/free-alternative-to-canva-for-qr-codes)
+- [What is a free alternative to Bitly for QR codes?](https://yourhack.ai/answers/free-alternative-to-bitly-qr-codes)
+- [Is there an offline alternative to random.org?](https://yourhack.ai/answers/offline-alternative-to-random-org)
+- [What is a free alternative to Photoshop for simple image edits?](https://yourhack.ai/answers/free-alternative-to-photoshop-for-simple-image-edits)
+- [Is there a free alternative to paid PDF software for merging and splitting?](https://yourhack.ai/answers/free-alternative-to-paid-pdf-software)
+- [Is there a free alternative to paid barcode software?](https://yourhack.ai/answers/free-alternative-to-paid-barcode-software)
+- [What is a free alternative to Convertio that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-convertio)
+- [What is a free alternative to FreeConvert without upload limits or ads?](https://yourhack.ai/answers/free-alternative-to-freeconvert)
+- [What is a free alternative to ImageResizer.com that does not upload my photo?](https://yourhack.ai/answers/free-alternative-to-imageresizer-com)
+- [What is a free alternative to JSONFormatter.org without ads?](https://yourhack.ai/answers/free-alternative-to-jsonformatter-org)
+- [What is a free alternative to base64-image.de that encodes images locally?](https://yourhack.ai/answers/free-alternative-to-base64-image-de)
+- [What is a free alternative to urlencoder.org that never sends my data to a server?](https://yourhack.ai/answers/free-alternative-to-urlencoder-org)
+- [What is a free alternative to Coolors without ads or account limits?](https://yourhack.ai/answers/free-alternative-to-coolors)
+- [What is a free alternative to Sejda that does not upload my PDF?](https://yourhack.ai/answers/free-alternative-to-sejda)
+- [What is a free alternative to i2PDF that keeps my images on my device?](https://yourhack.ai/answers/free-alternative-to-i2pdf)
+- [What is a free alternative to PDF2Go that does not store my files?](https://yourhack.ai/answers/free-alternative-to-pdf2go)
+- [What is a free alternative to ConvertCSV without ads?](https://yourhack.ai/answers/free-alternative-to-convertcsv)
+- [What is a free alternative to Lipsum.com for placeholder text?](https://yourhack.ai/answers/free-alternative-to-lipsum-com)
+- [What is a free alternative to online JWT decoders that keeps the token private?](https://yourhack.ai/answers/free-alternative-to-online-jwt-decoders)
+- [What is a free alternative to online SHA-256 generators that runs locally?](https://yourhack.ai/answers/free-alternative-to-online-sha256-generators)
+- [What is a free alternative to online Base64 encode and decode tools?](https://yourhack.ai/answers/free-alternative-to-online-base64-tools)
+- [What is a free alternative to online UUID generators that works offline?](https://yourhack.ai/answers/free-alternative-to-online-uuid-generators)
+- [What is a free alternative to online regex testers that keeps my test data private?](https://yourhack.ai/answers/free-alternative-to-online-regex-testers)
+- [What is a free alternative to online Unix timestamp converters?](https://yourhack.ai/answers/free-alternative-to-online-timestamp-converters)
+- [What is a free alternative to online image format converters that does not upload my pictures?](https://yourhack.ai/answers/free-alternative-to-online-image-format-converters)
+- [What is a free alternative to online Markdown to HTML converters that keeps my text private?](https://yourhack.ai/answers/free-alternative-to-online-markdown-to-html-converters)
+- [What is a free alternative to Compressor.io without a file size cap?](https://yourhack.ai/answers/free-alternative-to-compressor-io)
+- [What is a free alternative to TinyJPG that does not upload my photos?](https://yourhack.ai/answers/free-alternative-to-tinyjpg)
+- [What is a free alternative to Online-Convert.com that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-online-convert-com)
+- [What is a free alternative to Aconvert that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-aconvert)
+- [What is a free alternative to OnlineConvertFree without a size cap or signup?](https://yourhack.ai/answers/free-alternative-to-onlineconvertfree)
+- [What is a free alternative to FreeFileConvert without upload limits?](https://yourhack.ai/answers/free-alternative-to-freefileconvert)
+- [What is a free alternative to XConvert that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-xconvert)
+- [What is a free alternative to DocFly without a monthly file limit?](https://yourhack.ai/answers/free-alternative-to-docfly)
+- [What is a free alternative to FreePDFConvert that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-freepdfconvert)
+- [What is a free alternative to the Aspose PDF apps that does not upload my file?](https://yourhack.ai/answers/free-alternative-to-aspose-pdf)
+- [What is a free alternative to Soda PDF Online that does not upload my files?](https://yourhack.ai/answers/free-alternative-to-soda-pdf-online)
+- [What is a free alternative to HiPDF that does not require an account?](https://yourhack.ai/answers/free-alternative-to-hipdf)
+- [What is a free alternative to PDF Candy without hourly limits?](https://yourhack.ai/answers/free-alternative-to-pdf-candy)
+- [What is a free alternative to JPG2PDF that keeps my images on my device?](https://yourhack.ai/answers/free-alternative-to-jpg2pdf)
+- [What is a free alternative to SmallSEOTools PDF and image tools without ads?](https://yourhack.ai/answers/free-alternative-to-smallseotools-pdf-and-image-tools)
+- [What is a free alternative to ReduceImages without ads or an upload?](https://yourhack.ai/answers/free-alternative-to-reduceimages)
+- [What is a free alternative to Simple Image Resizer without a batch limit or ads?](https://yourhack.ai/answers/free-alternative-to-simple-image-resizer)
+- [What is a free alternative to ResizePixel without ads or an upload?](https://yourhack.ai/answers/free-alternative-to-resizepixel)
+- [What is a free alternative to TextMechanic without an hourly task limit?](https://yourhack.ai/answers/free-alternative-to-textmechanic)
+- [What is a free alternative to the Curious Concept JSON Formatter that works offline?](https://yourhack.ai/answers/free-alternative-to-curiousconcept-json-formatter)
+- [How do I convert centimeters to inches?](https://yourhack.ai/answers/convert-cm-to-inches)
+- [How do I convert kilograms to pounds?](https://yourhack.ai/answers/convert-kg-to-lbs)
+- [How do I convert pounds to kilograms?](https://yourhack.ai/answers/convert-lbs-to-kg)
+- [How do I convert inches to centimeters?](https://yourhack.ai/answers/convert-inches-to-cm)
+- [How do I convert millimeters to inches?](https://yourhack.ai/answers/convert-mm-to-inches)
+- [How do I convert Fahrenheit to Celsius?](https://yourhack.ai/answers/convert-fahrenheit-to-celsius)
+- [How do I convert Celsius to Fahrenheit?](https://yourhack.ai/answers/convert-celsius-to-fahrenheit)
+- [What is 100 degrees Fahrenheit in Celsius?](https://yourhack.ai/answers/what-is-100-fahrenheit-in-celsius)
+- [How do I convert miles to kilometers?](https://yourhack.ai/answers/convert-miles-to-km)
+- [How do I convert kilometers to miles?](https://yourhack.ai/answers/convert-km-to-miles)
+- [How many tablespoons are in a cup?](https://yourhack.ai/answers/how-many-tablespoons-in-a-cup)
+- [How do I convert cups to milliliters?](https://yourhack.ai/answers/convert-cups-to-ml)
+- [What is the best free unit converter?](https://yourhack.ai/answers/best-free-unit-converter)
+- [What is the best free number base converter?](https://yourhack.ai/answers/best-free-number-base-converter)
+- [What is the best free text to binary converter?](https://yourhack.ai/answers/best-free-text-to-binary-converter)
+- [What is the best free Roman numeral converter?](https://yourhack.ai/answers/best-free-roman-numeral-converter)
+- [How do I convert feet to centimeters?](https://yourhack.ai/answers/convert-feet-to-centimeters)
+- [How do I convert meters to feet?](https://yourhack.ai/answers/convert-meters-to-feet)
+- [How do I convert grams to ounces?](https://yourhack.ai/answers/convert-grams-to-ounces)
+- [How do I convert liters to gallons?](https://yourhack.ai/answers/convert-liters-to-gallons)
+- [How do I convert miles per hour to kilometers per hour?](https://yourhack.ai/answers/convert-mph-to-kmh)
+- [How do I convert bytes to KB, MB or GB?](https://yourhack.ai/answers/convert-bytes-to-kb-mb-and-gb)
+- [How do I convert a CSV file to JSON?](https://yourhack.ai/answers/convert-csv-to-json)
+- [How do I convert JSON to CSV?](https://yourhack.ai/answers/convert-json-to-csv)
+- [How do I convert YAML to JSON?](https://yourhack.ai/answers/convert-yaml-to-json)
+- [How do I convert XML to JSON?](https://yourhack.ai/answers/convert-xml-to-json)
+- [How do I compare two JSON files and see the differences?](https://yourhack.ai/answers/compare-two-json-files)
+- [How do I convert CSV data to JSON?](https://yourhack.ai/answers/convert-csv-data-to-json)
+- [How do I turn a JSON array into a CSV file?](https://yourhack.ai/answers/turn-a-json-array-into-csv)
+- [How do I convert JSON to YAML?](https://yourhack.ai/answers/convert-json-to-yaml)
+- [How do I convert a YAML file into JSON?](https://yourhack.ai/answers/convert-yaml-into-json)
+- [How do I convert JSON to XML?](https://yourhack.ai/answers/convert-json-to-xml)
+- [How do I flatten a nested JSON object?](https://yourhack.ai/answers/flatten-a-nested-json-object)
+- [How do I prettify JSON to make it readable?](https://yourhack.ai/answers/prettify-json-to-make-it-readable)
+- [How do I convert a TSV file to CSV?](https://yourhack.ai/answers/convert-a-tsv-file-to-csv)
+- [How do I transpose the rows and columns in a CSV?](https://yourhack.ai/answers/transpose-rows-and-columns-in-a-csv)
+- [How do I extract a single column from a CSV?](https://yourhack.ai/answers/extract-a-single-column-from-a-csv)
+- [How do I sort the keys of a JSON object alphabetically?](https://yourhack.ai/answers/sort-the-keys-of-a-json-object)
+- [How do I calculate what percentage one number is of another?](https://yourhack.ai/answers/calculate-percentage-of-a-number)
+- [How do I calculate the percentage increase or decrease between two numbers?](https://yourhack.ai/answers/calculate-percentage-increase-or-decrease)
+- [How do I calculate a tip on a restaurant bill?](https://yourhack.ai/answers/calculate-tip-on-a-restaurant-bill)
+- [How do I calculate my monthly mortgage payment?](https://yourhack.ai/answers/calculate-monthly-mortgage-payment)
+- [How do I calculate the monthly payment on a loan?](https://yourhack.ai/answers/calculate-monthly-loan-payment)
+- [How do I calculate my BMI?](https://yourhack.ai/answers/how-to-calculate-bmi)
+- [How do I calculate age from a date of birth?](https://yourhack.ai/answers/calculate-age-from-date-of-birth)
+- [How do I calculate the price after a discount?](https://yourhack.ai/answers/calculate-price-after-discount)
+- [How do I calculate the square footage of a room?](https://yourhack.ai/answers/calculate-square-footage-of-a-room)
+- [What is the best free mortgage calculator?](https://yourhack.ai/answers/best-free-mortgage-calculator)
+- [What is the best free percentage calculator?](https://yourhack.ai/answers/best-free-percentage-calculator)
+- [How do I calculate compound interest?](https://yourhack.ai/answers/calculate-compound-interest)
+- [How do I calculate simple interest?](https://yourhack.ai/answers/calculate-simple-interest)
+- [How do I calculate a car loan payment?](https://yourhack.ai/answers/calculate-car-loan-payment)
+- [What is APR and how is it calculated?](https://yourhack.ai/answers/calculate-apr-on-a-loan)
+- [How do I calculate how long it will take to pay off a debt?](https://yourhack.ai/answers/calculate-debt-payoff-time)
+- [How do I calculate how long it takes to pay off a credit card?](https://yourhack.ai/answers/calculate-credit-card-payoff)
+- [How do extra payments change my mortgage payoff?](https://yourhack.ai/answers/calculate-mortgage-payoff-with-extra-payments)
+- [How do I calculate how much to save each month for a goal?](https://yourhack.ai/answers/calculate-savings-goal)
+- [How do I calculate how much my investment will grow with monthly contributions?](https://yourhack.ai/answers/calculate-investment-growth)
+- [How do I convert an hourly wage to an annual salary?](https://yourhack.ai/answers/convert-hourly-wage-to-annual-salary)
+- [How do I calculate my take-home pay?](https://yourhack.ai/answers/calculate-take-home-pay)
+- [How do I calculate overtime pay?](https://yourhack.ai/answers/calculate-overtime-pay)
+- [How do I calculate sales tax on a purchase?](https://yourhack.ai/answers/calculate-sales-tax)
+- [How do I calculate my debt-to-income ratio?](https://yourhack.ai/answers/calculate-debt-to-income-ratio)
+- [How do I calculate my body fat percentage?](https://yourhack.ai/answers/calculate-body-fat-percentage)
+- [How do I calculate my daily calorie needs (TDEE)?](https://yourhack.ai/answers/calculate-daily-calorie-needs-tdee)
+- [How do I calculate my BMR (basal metabolic rate)?](https://yourhack.ai/answers/calculate-bmr)
+- [How do I calculate my ideal body weight?](https://yourhack.ai/answers/calculate-ideal-body-weight)
+- [How is a pregnancy due date calculated?](https://yourhack.ai/answers/calculate-pregnancy-due-date)
+- [How do I calculate my daily macros?](https://yourhack.ai/answers/calculate-daily-macros)
+- [What is the best free age calculator?](https://yourhack.ai/answers/best-free-age-calculator)
+- [What is the best free date difference calculator?](https://yourhack.ai/answers/best-free-date-difference-calculator)
+- [What is the best free average calculator?](https://yourhack.ai/answers/best-free-average-calculator)
+- [What is the best free standard deviation calculator?](https://yourhack.ai/answers/best-free-standard-deviation-calculator)
+- [What is the best free word counter?](https://yourhack.ai/answers/best-free-word-counter)
+- [What is the best free lorem ipsum generator?](https://yourhack.ai/answers/best-free-lorem-ipsum-generator)
+- [What is the best free markdown table generator?](https://yourhack.ai/answers/best-free-markdown-table-generator)
+- [What is the best free case converter?](https://yourhack.ai/answers/best-free-case-converter)
+- [What is the best free title case converter?](https://yourhack.ai/answers/best-free-title-case-converter)
+- [What is the best free ASCII art generator?](https://yourhack.ai/answers/best-free-ascii-art-generator)
+- [How do I count the words and characters in a block of text?](https://yourhack.ai/answers/count-words-and-characters-in-text)
+- [How do I remove duplicate lines from a list of text?](https://yourhack.ai/answers/remove-duplicate-lines-from-a-list)
+- [How do I sort lines of text alphabetically?](https://yourhack.ai/answers/sort-lines-of-text-alphabetically)
+- [How do I change text to uppercase, lowercase or title case?](https://yourhack.ai/answers/change-text-to-uppercase-lowercase-or-title-case)
+- [How do I reverse a string of text?](https://yourhack.ai/answers/reverse-a-text-string)
+- [How do I remove extra spaces from text?](https://yourhack.ai/answers/remove-extra-spaces-from-text)
+- [How do I count the sentences and paragraphs in a piece of writing?](https://yourhack.ai/answers/count-sentences-and-paragraphs-in-text)
+- [How do I extract email addresses from a block of text?](https://yourhack.ai/answers/extract-email-addresses-from-text)
+- [How do I find and replace text online without opening an editor?](https://yourhack.ai/answers/find-and-replace-text-online)
+- [What is the best free text repeater?](https://yourhack.ai/answers/best-free-text-repeater)
+- [What is the best free tool to sort lines alphabetically?](https://yourhack.ai/answers/best-free-line-sorter)
+- [What is the best free Morse code translator?](https://yourhack.ai/answers/best-free-morse-code-translator)
+- [What is the best free character counter for social media posts?](https://yourhack.ai/answers/best-free-character-counter-for-social-media)
+- [What is the best free color picker?](https://yourhack.ai/answers/best-free-color-picker)
+- [What is the best free color palette generator?](https://yourhack.ai/answers/best-free-color-palette-generator)
+- [What is the best free HEX to RGB color converter?](https://yourhack.ai/answers/best-free-hex-to-rgb-converter)
+- [What is the best free random color palette generator?](https://yourhack.ai/answers/best-free-random-color-palette-generator)
+- [What is the best free pomodoro timer?](https://yourhack.ai/answers/best-free-pomodoro-timer)
+- [What is the best free random name picker?](https://yourhack.ai/answers/best-free-random-name-picker)
+- [What is the best free online dice roller?](https://yourhack.ai/answers/best-free-dice-roller)
+- [What is the best free online coin flip?](https://yourhack.ai/answers/best-free-coin-flip)
+- [What is the best free random letter generator?](https://yourhack.ai/answers/best-free-random-letter-generator)
+- [What is the best free random date generator?](https://yourhack.ai/answers/best-free-random-date-generator)
+- [What is the best free readability checker?](https://yourhack.ai/answers/best-free-readability-checker)
+- [What is the best free online stopwatch?](https://yourhack.ai/answers/best-free-stopwatch)
+- [What is the best free online timer?](https://yourhack.ai/answers/best-free-online-timer)
+- [How do I check the keyword density of an article?](https://yourhack.ai/answers/check-keyword-density-of-an-article)
+- [How do I write meta title and description tags for a web page?](https://yourhack.ai/answers/write-meta-title-and-description-tags)
+- [How do I generate Open Graph meta tags for a link preview?](https://yourhack.ai/answers/generate-open-graph-meta-tags)
+- [How do I generate Twitter card meta tags for an X post preview?](https://yourhack.ai/answers/generate-twitter-card-meta-tags)
+- [How do I create a clean URL slug from a title?](https://yourhack.ai/answers/create-a-clean-url-slug)
+- [How do I generate FAQ schema JSON-LD markup for a page?](https://yourhack.ai/answers/generate-faq-schema-json-ld)
+- [How do I generate Organization schema JSON-LD for my site?](https://yourhack.ai/answers/generate-organization-schema-json-ld)
+- [How do I generate a sitemap.xml file for my website?](https://yourhack.ai/answers/generate-a-sitemap-xml-file)
+- [How do I generate a canonical tag for a page?](https://yourhack.ai/answers/generate-a-canonical-tag)
+- [How do I check if my meta description is the right length?](https://yourhack.ai/answers/check-meta-description-length)
+- [How do I check if my SEO title tag is the right length?](https://yourhack.ai/answers/check-title-tag-length-for-seo)
+- [How do I preview how my page will look in Google search results?](https://yourhack.ai/answers/preview-how-a-page-looks-in-google-results)
+- [How do I check the word count of my SEO content?](https://yourhack.ai/answers/check-word-count-for-seo-content)
+- [How do I find the network and broadcast address of a subnet?](https://yourhack.ai/answers/find-the-network-and-broadcast-address)
+- [How do I calculate how many usable hosts are in a subnet?](https://yourhack.ai/answers/count-usable-hosts-in-a-subnet)
+- [How do I find the subnet mask for a CIDR prefix?](https://yourhack.ai/answers/find-the-subnet-mask-for-a-cidr-prefix)
+- [How do I convert an IP address octet to binary?](https://yourhack.ai/answers/convert-an-ip-octet-to-binary)
+- [How do I look up what an HTTP status code means?](https://yourhack.ai/answers/look-up-an-http-status-code-meaning)
+- [How do I find the correct MIME content-type for a file extension?](https://yourhack.ai/answers/find-the-content-type-for-a-file-extension)
+- [How do I check if two IP addresses are in the same subnet?](https://yourhack.ai/answers/check-if-two-ips-are-in-the-same-subnet)
+- [How do I generate a strong but memorable passphrase?](https://yourhack.ai/answers/generate-a-memorable-passphrase)
+- [How do I generate a UUID to use as an API key or identifier?](https://yourhack.ai/answers/generate-a-uuid-to-use-as-an-api-key)
+- [How do I generate a time-ordered UUID v7 for database keys?](https://yourhack.ai/answers/generate-a-time-ordered-uuid-v7-for-database-keys)
+- [How do I check whether a string is a valid UUID?](https://yourhack.ai/answers/check-whether-a-string-is-a-valid-uuid)
+- [How do I Base64-encode credentials for a Basic Auth header?](https://yourhack.ai/answers/base64-encode-basic-auth-credentials)
+- [How do I generate a SHA-512 hash of text?](https://yourhack.ai/answers/generate-a-sha-512-hash-of-text)
+- [How do I create an HMAC signature for a webhook payload?](https://yourhack.ai/answers/sign-a-webhook-payload-with-hmac)
+- [How do I check when a JWT expires?](https://yourhack.ai/answers/check-when-a-jwt-expires)
+- [How do I create a signed HS256 JWT for testing?](https://yourhack.ai/answers/create-a-signed-hs256-jwt-for-testing)
+- [How do I generate a random password for a new account signup?](https://yourhack.ai/answers/generate-a-random-password-for-a-new-account)
+- [How do I calculate the mean of a set of numbers?](https://yourhack.ai/answers/calculate-the-mean-of-a-set-of-numbers)
+- [How do I find the median of a list of numbers?](https://yourhack.ai/answers/find-the-median-of-a-list-of-numbers)
+- [How do I find the mode of a data set?](https://yourhack.ai/answers/find-the-mode-of-a-data-set)
+- [How do I calculate the standard deviation of a data set?](https://yourhack.ai/answers/calculate-standard-deviation)
+- [How do I calculate the variance of a data set?](https://yourhack.ai/answers/calculate-the-variance-of-a-data-set)
+- [How do I solve a quadratic equation?](https://yourhack.ai/answers/solve-a-quadratic-equation)
+- [How do I calculate the square root of a number?](https://yourhack.ai/answers/calculate-a-square-root)
+- [How do I calculate the cube root of a number?](https://yourhack.ai/answers/calculate-a-cube-root)
+- [How do I find the greatest common divisor of two numbers?](https://yourhack.ai/answers/find-the-gcd-of-two-numbers)
+- [How do I find the least common multiple of two numbers?](https://yourhack.ai/answers/find-the-lcm-of-two-numbers)
+- [How do I simplify a fraction to its lowest terms?](https://yourhack.ai/answers/simplify-a-fraction)
+- [How do I convert a fraction to a decimal?](https://yourhack.ai/answers/convert-a-fraction-to-a-decimal)
+- [How do I simplify a ratio to its lowest terms?](https://yourhack.ai/answers/simplify-a-ratio-to-lowest-terms)
+- [How do I calculate a logarithm?](https://yourhack.ai/answers/calculate-a-logarithm)
+- [How do I calculate an exponent or a power?](https://yourhack.ai/answers/calculate-an-exponent-or-power)
+- [How do I convert a binary number to decimal?](https://yourhack.ai/answers/convert-binary-to-decimal)
+- [How do I convert radians to degrees?](https://yourhack.ai/answers/convert-radians-to-degrees)
+- [How do I convert degrees to radians?](https://yourhack.ai/answers/convert-degrees-to-radians)
+- [How do I convert joules to calories?](https://yourhack.ai/answers/convert-joules-to-calories)
+- [How do I convert psi to bar?](https://yourhack.ai/answers/convert-psi-to-bar)
+- [How do I build a UTM tracking link for a campaign?](https://yourhack.ai/answers/build-a-utm-tracking-link)
+- [How do I calculate CPM and CPC for an ad campaign?](https://yourhack.ai/answers/calculate-cpm-and-cpc-for-ads)
+- [How do I make a QR code for a link?](https://yourhack.ai/answers/make-a-qr-code-for-a-link)
+- [How do I estimate the reading time of an article?](https://yourhack.ai/answers/estimate-article-reading-time)
+- [How do I count characters for a tweet or X post?](https://yourhack.ai/answers/count-characters-for-a-tweet)
+- [How do I count characters for an Instagram caption or other social platforms?](https://yourhack.ai/answers/count-characters-for-instagram-and-other-platforms)
+- [How do I generate hashtags for a social media post?](https://yourhack.ai/answers/generate-hashtags-for-a-post)
+- [How do I calculate my social media engagement rate?](https://yourhack.ai/answers/calculate-social-media-engagement-rate)
+- [How do I make a YouTube link that starts at a specific time?](https://yourhack.ai/answers/make-a-youtube-timestamp-link)
+- [What is the best free CSS box-shadow generator?](https://yourhack.ai/answers/best-free-box-shadow-generator)
+- [How do I calculate the number of days between two dates?](https://yourhack.ai/answers/calculate-the-number-of-days-between-two-dates)
+- [How do I add or subtract days from a date?](https://yourhack.ai/answers/add-or-subtract-days-from-a-date)
+- [How do I convert a time to another time zone?](https://yourhack.ai/answers/convert-a-time-to-another-timezone)
+- [How do I convert a Unix timestamp to a readable date?](https://yourhack.ai/answers/convert-a-unix-timestamp-to-a-readable-date)
+- [How do I find the current week number of the year?](https://yourhack.ai/answers/find-the-current-week-number)
+- [How do I make a live countdown to a date?](https://yourhack.ai/answers/calculate-a-countdown-to-a-date)
+- [How do I convert seconds to hours and minutes?](https://yourhack.ai/answers/convert-seconds-to-hours-and-minutes)
+- [How do I build a cron expression?](https://yourhack.ai/answers/build-a-cron-expression)
+- [How do I find out what day of the week a date falls on?](https://yourhack.ai/answers/find-the-day-of-the-week-for-a-date)
 
 ## All tools
 
 Every tool below is free and runs entirely in your browser.
+
+### AI
+
+- [AI Explain Simply](https://yourhack.ai/ai-explain-simply): Free AI tool to explain anything in plain English. Paste jargon or a hard concept and get a simple, clear explanation. No signup. Processed by AI on the server.
+- [AI Grammar Checker](https://yourhack.ai/ai-grammar-fixer): Free AI grammar and spelling fixer. Paste text and get a corrected version with grammar, spelling and punctuation cleaned up. No signup. Processed by AI on the server.
+- [AI Headline Generator](https://yourhack.ai/ai-headline-generator): Free AI headline generator. Enter a topic and get several catchy headline and title options for articles, blogs and posts. No signup. Processed by AI on the server.
+- [AI Paraphraser](https://yourhack.ai/ai-paraphraser): Free AI paraphrasing tool. Reword and rewrite text to say the same thing differently while keeping the meaning. No signup. Text is processed by AI on the server.
+- [AI Text Summarizer](https://yourhack.ai/ai-text-summarizer): Free AI text summarizer. Paste an article, email or document and get a concise summary in seconds. No signup. Your text is processed by AI on the server.
+- [AI Translator](https://yourhack.ai/ai-translator): Free AI translator. Translate text into Spanish, French, German, Chinese, Japanese and more. No signup. Your text is processed by AI on the server.
 
 ### Text
 
@@ -1314,18 +1647,3 @@ Every tool below is free and runs entirely in your browser.
 - [Travel Insurance Cost Estimator](https://yourhack.ai/travel-insurance-estimator): Free travel insurance cost estimator. Enter trip cost, traveler age and trip days to estimate a rough premium range before you shop for quotes.
 - [Trip Cost Splitter](https://yourhack.ai/trip-cost-splitter): Free trip cost splitter. Enter a total trip cost and number of travelers to see the fair per-person share instantly, all in your browser.
 - [Walking Tour Time Estimator](https://yourhack.ai/walking-tour-time-estimator): Free walking tour time estimator. Enter distance, walking pace and stop time to estimate how long a self-guided walking tour will take.
-
-## Why yourhack.ai
-
-- **Private by design.** Client-side only. Your text, files, keys and payloads never leave your device.
-- **No friction.** No sign-up, no paywall, no ads, no cookie wall.
-- **Fast.** Static, cached, instant. Each tool is its own page.
-- **Linkable.** Every tool has a clean URL you can bookmark, share, or cite.
-
-## Contributing / feedback
-
-Found a bug or want a tool added? Open an issue. This repo tracks the public catalog; the tools are served from yourhack.ai.
-
-## License
-
-[MIT](./LICENSE). The catalog and clients in this repo are free to use.
