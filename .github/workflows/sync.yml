@@ -1,0 +1,43 @@
+name: Sync with yourhack.ai
+
+on:
+  schedule:
+    - cron: '17 */6 * * *' # every 6 hours
+  workflow_dispatch: {} # manual run from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Stops (exit 1, nothing written) if the site is down, a feed is malformed,
+      # or a count drops by more than 25% since the last sync.
+      - name: Sync from the live site
+        run: node scripts/sync.mjs
+
+      - name: Commit and push if anything changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "sync: launches and tools from yourhack.ai"
+            git push
+          else
+            echo "No changes"
+          fi
