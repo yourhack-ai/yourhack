@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 109,
+  "count": 110,
   "launches": [
+    {
+      "id": "cholobondhu",
+      "name": "Cholobondhu",
+      "url": "https://yourhack.ai/directory/cholobondhu",
+      "externalUrl": "https://cholobondhu.com/",
+      "tagline": "Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook…",
+      "category": "social",
+      "listedAt": "2026-12-06",
+      "featured": false
+    },
     {
       "id": "supastack",
       "name": "supastack",

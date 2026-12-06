@@ -1,8 +1,8 @@
 # yourhack.ai: launch directory for indie makers and AI tools
 
-**[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** Right now it has **109 live launches** and **1078 free browser tools** that run on the page with no sign-up.
+**[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** Right now it has **110 live launches** and **1078 free browser tools** that run on the page with no sign-up.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-06 13:03 UTC · 109 launches · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-06 20:41 UTC · 110 launches · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🆕 **All launches on the site:** https://yourhack.ai/launches
@@ -17,6 +17,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [Cholobondhu](https://yourhack.ai/directory/cholobondhu) | Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook… | Social & Community | 2026-12-06 |
 | [supastack](https://yourhack.ai/directory/supastack) | Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and… | Developer Tools | 2026-12-05 |
 | [Seedream 5.5](https://yourhack.ai/directory/seedream55) | Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free… | AI | 2026-12-05 |
 | [propello](https://yourhack.ai/directory/propello) | The distribution playbook, gamified | Marketing & Sales | 2026-12-02 |
@@ -36,9 +37,8 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [SunoDownloader.pro](https://yourhack.ai/directory/sunodownloader) | Downloads public songs in MP3, WAV, and original audio formats. | Tools | 2026-11-20 |
 | [Expired Auctions](https://yourhack.ai/directory/expiredauctions) | Find expired domain name deals faster with curated auction rankings, SEO data, backlinks, and investor-ready… | Data & Analytics | 2026-11-20 |
 | [SameMuse](https://yourhack.ai/directory/samemuse) | Upload photo and garment for virtual try-on before checkout. | Ecommerce | 2026-11-20 |
-| [ModelSnap](https://yourhack.ai/directory/modelsnap) | Generates listing images for clothing sellers | Ecommerce | 2026-11-20 |
 
-## All 109 launches by category
+## All 110 launches by category
 
 Newest first in each category. The first link opens the listing on yourhack.ai, the second the maker's own site.
 
@@ -127,6 +127,10 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [SEOLister](https://yourhack.ai/directory/ecomzenith): Creates Etsy listings with AI-generated titles, tags, and descriptions. · [seolister.ecomzenith.com](https://seolister.ecomzenith.com/)
 - [SameMuse](https://yourhack.ai/directory/samemuse): Upload photo and garment for virtual try-on before checkout. · [samemuse.com](https://samemuse.com/)
 - [ModelSnap](https://yourhack.ai/directory/modelsnap): Generates listing images for clothing sellers · [modelsnap.app](https://modelsnap.app/)
+
+### Social & Community (1)
+
+- [Cholobondhu](https://yourhack.ai/directory/cholobondhu): Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook… · [cholobondhu.com](https://cholobondhu.com/)
 
 ### Health & Fitness (1)
 
