@@ -2,7 +2,7 @@
 
 **[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** Right now it has **109 live launches** and **1078 free browser tools** that run on the page with no sign-up.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-06 09:41 UTC · 109 launches · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-06 13:03 UTC · 109 launches · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🆕 **All launches on the site:** https://yourhack.ai/launches
@@ -15,28 +15,28 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 ## 🆕 Newest launches
 
-| Launch | What it is | Category |
-| ------ | ---------- | -------- |
-| [supastack](https://yourhack.ai/directory/supastack) | Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and… | Developer Tools |
-| [Seedream 5.5](https://yourhack.ai/directory/seedream55) | Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free… | AI |
-| [propello](https://yourhack.ai/directory/propello) | The distribution playbook, gamified | Marketing & Sales |
-| [VibeKing](https://yourhack.ai/directory/vibeking) | Discover what people are building with AI | Marketing & Sales |
-| [TelegramUserID](https://yourhack.ai/directory/telegramuserid) | Find your Telegram user ID, chat ID or channel ID | Tools |
-| [aiai.dog](https://yourhack.ai/directory/aiai-dog) | Meet Byte, your AI dog companion | Games & Entertainment |
-| [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit) | Free multiplayer 3D cat game in your browser | Games & Entertainment |
-| [liquidation.lol](https://yourhack.ai/directory/liquidation-lol) | Watch crypto traders get liquidated in real time | Finance |
-| [WhatsTrending](https://yourhack.ai/directory/whatstrending) | What is trending in AI, measured daily | AI |
-| [justmeme.wtf](https://yourhack.ai/directory/justmeme) | AI meme generator: describe it, get a meme | AI |
-| [superagnt](https://yourhack.ai/directory/superagnt) | Marketing plugin for Claude and ChatGPT that helps businesses find customers through outbound, SEO and ads. | Marketing & Sales |
-| [AiToolsList.Tools](https://yourhack.ai/directory/aitoolslist) | Curated directory of AI tools, SaaS products, and productivity software | AI |
-| [NoReason](https://yourhack.ai/directory/noreason) | Chaos as a Service | Developer Tools |
-| [Average and Standard Deviation Calculator](https://yourhack.ai/directory/avgsd) | Calculate mean, sample and population SD, and variance | Tools |
-| [SEOLister](https://yourhack.ai/directory/ecomzenith) | Creates Etsy listings with AI-generated titles, tags, and descriptions. | Ecommerce |
-| [Quiet Lion Report](https://yourhack.ai/directory/quietlionreport) | Monthly AI product traffic and growth rankings | Data & Analytics |
-| [SunoDownloader.pro](https://yourhack.ai/directory/sunodownloader) | Downloads public songs in MP3, WAV, and original audio formats. | Tools |
-| [Expired Auctions](https://yourhack.ai/directory/expiredauctions) | Find expired domain name deals faster with curated auction rankings, SEO data, backlinks, and investor-ready… | Data & Analytics |
-| [SameMuse](https://yourhack.ai/directory/samemuse) | Upload photo and garment for virtual try-on before checkout. | Ecommerce |
-| [ModelSnap](https://yourhack.ai/directory/modelsnap) | Generates listing images for clothing sellers | Ecommerce |
+| Launch | What it is | Category | Listed |
+| ------ | ---------- | -------- | ------ |
+| [supastack](https://yourhack.ai/directory/supastack) | Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and… | Developer Tools | 2026-12-05 |
+| [Seedream 5.5](https://yourhack.ai/directory/seedream55) | Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free… | AI | 2026-12-05 |
+| [propello](https://yourhack.ai/directory/propello) | The distribution playbook, gamified | Marketing & Sales | 2026-12-02 |
+| [VibeKing](https://yourhack.ai/directory/vibeking) | Discover what people are building with AI | Marketing & Sales | 2026-12-02 |
+| [TelegramUserID](https://yourhack.ai/directory/telegramuserid) | Find your Telegram user ID, chat ID or channel ID | Tools | 2026-12-02 |
+| [aiai.dog](https://yourhack.ai/directory/aiai-dog) | Meet Byte, your AI dog companion | Games & Entertainment | 2026-12-02 |
+| [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit) | Free multiplayer 3D cat game in your browser | Games & Entertainment | 2026-12-02 |
+| [liquidation.lol](https://yourhack.ai/directory/liquidation-lol) | Watch crypto traders get liquidated in real time | Finance | 2026-12-02 |
+| [WhatsTrending](https://yourhack.ai/directory/whatstrending) | What is trending in AI, measured daily | AI | 2026-12-02 |
+| [justmeme.wtf](https://yourhack.ai/directory/justmeme) | AI meme generator: describe it, get a meme | AI | 2026-12-02 |
+| [superagnt](https://yourhack.ai/directory/superagnt) | Marketing plugin for Claude and ChatGPT that helps businesses find customers through outbound, SEO and ads. | Marketing & Sales | 2026-12-01 |
+| [AiToolsList.Tools](https://yourhack.ai/directory/aitoolslist) | Curated directory of AI tools, SaaS products, and productivity software | AI | 2026-11-30 |
+| [NoReason](https://yourhack.ai/directory/noreason) | Chaos as a Service | Developer Tools | 2026-11-26 |
+| [Average and Standard Deviation Calculator](https://yourhack.ai/directory/avgsd) | Calculate mean, sample and population SD, and variance | Tools | 2026-11-26 |
+| [SEOLister](https://yourhack.ai/directory/ecomzenith) | Creates Etsy listings with AI-generated titles, tags, and descriptions. | Ecommerce | 2026-11-23 |
+| [Quiet Lion Report](https://yourhack.ai/directory/quietlionreport) | Monthly AI product traffic and growth rankings | Data & Analytics | 2026-11-22 |
+| [SunoDownloader.pro](https://yourhack.ai/directory/sunodownloader) | Downloads public songs in MP3, WAV, and original audio formats. | Tools | 2026-11-20 |
+| [Expired Auctions](https://yourhack.ai/directory/expiredauctions) | Find expired domain name deals faster with curated auction rankings, SEO data, backlinks, and investor-ready… | Data & Analytics | 2026-11-20 |
+| [SameMuse](https://yourhack.ai/directory/samemuse) | Upload photo and garment for virtual try-on before checkout. | Ecommerce | 2026-11-20 |
+| [ModelSnap](https://yourhack.ai/directory/modelsnap) | Generates listing images for clothing sellers | Ecommerce | 2026-11-20 |
 
 ## All 109 launches by category
 

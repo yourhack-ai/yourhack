@@ -109,7 +109,7 @@
     "/api/directory": {
       "get": {
         "summary": "List third-party tool listings",
-        "description": "Returns the curated directory of recommended external tools (source \"curated\") plus every live tool listed by its maker (source \"maker\"). Each listing includes the listing page url on yourhack.ai and the external tool url.",
+        "description": "Returns the curated directory of recommended external tools (source \"curated\") plus every live tool listed by its maker (source \"maker\"), newest maker listing first. Each listing includes the listing page url on yourhack.ai, the external tool url, whether a Featured week is running, and the day a maker listing went live.",
         "responses": {
           "200": {
             "description": "The full directory of external tool listings.",
@@ -266,6 +266,18 @@
               "maker"
             ],
             "description": "curated = our editorial pick; maker = listed by its maker."
+          },
+          "featured": {
+            "type": "boolean",
+            "description": "True while a paid Featured week is running for this listing."
+          },
+          "listedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date",
+            "description": "Day the maker listing went live (UTC). Null for curated picks."
           }
         }
       },
