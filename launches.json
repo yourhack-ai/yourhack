@@ -1,7 +1,27 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 110,
+  "count": 112,
   "launches": [
+    {
+      "id": "keepbatch",
+      "name": "Soap Cost Calculator by KeepBatch",
+      "url": "https://yourhack.ai/directory/keepbatch",
+      "externalUrl": "https://keepbatch.com/tools/soap-cost-calculator",
+      "tagline": "Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per bar, and…",
+      "category": "tools",
+      "listedAt": "2026-12-06",
+      "featured": false
+    },
+    {
+      "id": "vibecoding",
+      "name": "Vibe Coding Builders",
+      "url": "https://yourhack.ai/directory/vibecoding",
+      "externalUrl": "https://www.vibecoding.builders/",
+      "tagline": "Find someone one stage ahead of you, building with AI",
+      "category": "social",
+      "listedAt": "2026-12-06",
+      "featured": false
+    },
     {
       "id": "cholobondhu",
       "name": "Cholobondhu",
