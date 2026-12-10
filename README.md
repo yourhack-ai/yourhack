@@ -1,8 +1,8 @@
 # yourhack.ai: launch directory for indie makers and AI tools
 
-**[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** Right now it has **112 live launches** and **1078 free browser tools** that run on the page with no sign-up.
+**[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** Right now it has **113 live launches** and **1078 free browser tools** that run on the page with no sign-up.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-07 08:31 UTC · 112 launches · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-10 23:02 UTC · 113 launches · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🆕 **All launches on the site:** https://yourhack.ai/launches
@@ -17,6 +17,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [EstudiaFacil](https://yourhack.ai/directory/estudiafacil) | AI study tools from your notes, PDFs and videos | Education | 2026-12-10 |
 | [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch) | Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per… | Tools | 2026-12-06 |
 | [Vibe Coding Builders](https://yourhack.ai/directory/vibecoding) | Find someone one stage ahead of you, building with AI | Social & Community | 2026-12-06 |
 | [Cholobondhu](https://yourhack.ai/directory/cholobondhu) | Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook… | Social & Community | 2026-12-06 |
@@ -36,9 +37,8 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [Average and Standard Deviation Calculator](https://yourhack.ai/directory/avgsd) | Calculate mean, sample and population SD, and variance | Tools | 2026-11-26 |
 | [SEOLister](https://yourhack.ai/directory/ecomzenith) | Creates Etsy listings with AI-generated titles, tags, and descriptions. | Ecommerce | 2026-11-23 |
 | [Quiet Lion Report](https://yourhack.ai/directory/quietlionreport) | Monthly AI product traffic and growth rankings | Data & Analytics | 2026-11-22 |
-| [SunoDownloader.pro](https://yourhack.ai/directory/sunodownloader) | Downloads public songs in MP3, WAV, and original audio formats. | Tools | 2026-11-20 |
 
-## All 112 launches by category
+## All 113 launches by category
 
 Newest first in each category. The first link opens the listing on yourhack.ai, the second the maker's own site.
 
@@ -137,8 +137,9 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 - [Peptide Manager Pro](https://yourhack.ai/directory/peptidemanagerpro): Cited research-peptide library, plus reconstitution calculator and tracker. Free library; paid tools 4.99/mo. · [peptidemanagerpro.com](https://peptidemanagerpro.com/)
 
-### Education (2)
+### Education (3)
 
+- [EstudiaFacil](https://yourhack.ai/directory/estudiafacil): AI study tools from your notes, PDFs and videos · [estudiafacil.es](https://estudiafacil.es/)
 - [Eppika App](https://yourhack.ai/directory/eppika): Learn languages by reading books you love · [eppika.com](https://eppika.com/)
 - [Languals](https://yourhack.ai/directory/languals-2): Language learning through spoken conversation · [languals.fr](https://languals.fr/)
 

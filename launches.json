@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 112,
+  "count": 113,
   "launches": [
+    {
+      "id": "estudiafacil",
+      "name": "EstudiaFacil",
+      "url": "https://yourhack.ai/directory/estudiafacil",
+      "externalUrl": "https://estudiafacil.es/",
+      "tagline": "AI study tools from your notes, PDFs and videos",
+      "category": "education",
+      "listedAt": "2026-12-10",
+      "featured": false
+    },
     {
       "id": "keepbatch",
       "name": "Soap Cost Calculator by KeepBatch",
