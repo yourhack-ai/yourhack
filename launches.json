@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 113,
+  "count": 114,
   "launches": [
+    {
+      "id": "fgiust",
+      "name": "SameSame",
+      "url": "https://yourhack.ai/directory/fgiust",
+      "externalUrl": "https://samesame.fgiust.com/",
+      "tagline": "Find similar products by image on Amazon, Temu, AliExpress and eBay",
+      "category": "ecommerce",
+      "listedAt": "2026-12-11",
+      "featured": false
+    },
     {
       "id": "estudiafacil",
       "name": "EstudiaFacil",
