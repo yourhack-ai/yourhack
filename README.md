@@ -2,13 +2,14 @@
 
 **[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** It also has **1078 free browser tools** that run on the page with no sign-up.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-11 15:22 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-11 18:20 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
 - 🆕 **All launches on the site:** https://yourhack.ai/launches
 - 🤖 **For AI assistants:** https://yourhack.ai/llms.txt
 - 🔌 **Free API:** [jump to the API](#api) · OpenAPI at https://yourhack.ai/openapi.json
+- 🛠️ **Launch from your AI agent:** [MCP server + launch API](#launch-from-your-ai-agent) for Claude Code and Cursor
 
 ## ⭐ Featured this week
 
@@ -254,6 +255,41 @@ Every tool runs in your browser: no sign-up, nothing to install. The full list w
 | [Electronics](https://yourhack.ai/c/electronics) | 22 |
 | [Gardening](https://yourhack.ai/c/gardening) | 20 |
 | [Travel](https://yourhack.ai/c/travel) | 22 |
+
+## Launch from your AI agent
+
+Claude Code, Cursor or any MCP client can launch your project on yourhack.ai, check it, list other launch sites and get the Fast Track payment link. **The agent never pays:** it only gets a Stripe Checkout link that you open and pay in your own browser.
+
+1. Sign in on https://yourhack.ai/my and press **Create API key**. The key is shown once; yourhack keeps a hash of it and its first 12 characters, never the whole key.
+2. Add the MCP server. Claude Code (add `--scope user` to have it in every project):
+
+```bash
+claude mcp add --transport http yourhack https://yourhack.ai/mcp --header "Authorization: Bearer YOUR_API_KEY"
+```
+
+Cursor: put this in `~/.cursor/mcp.json` (every project) or `.cursor/mcp.json` (one project), with YOURHACK_API_KEY set in your environment:
+
+```json
+{
+  "mcpServers": {
+    "yourhack": {
+      "url": "https://yourhack.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:YOURHACK_API_KEY}"
+      }
+    }
+  }
+}
+```
+
+| Tool | What it does | Key |
+| ---- | ------------ | --- |
+| `launch_project` | Lists a project by its URL, the same as the website form: AI drafts the listing from the page, it joins the free review queue, and the reply has the review due date and the Fast Track link | yes |
+| `project_status` | In review (with the due date), passed review (with the badge line to add), live (with the link) or not listed | yes |
+| `where_to_launch` | Other launch sites from the comparison table on /submit-your-tool: cost, account, link type, review time, the date each was read | no |
+| `fast_track` | A Stripe Checkout link for Fast Track ($9) or the Launch bundle ($25) | yes |
+
+The same functions are a REST API under `/api/v1` (Bearer key): spec at https://yourhack.ai/openapi-launch.json, docs at https://yourhack.ai/developers. Limit: 3 new launches per account per UTC day (all of its keys together).
 
 ## API
 
