@@ -125,11 +125,15 @@ const out = [];
 out.push('# yourhack.ai: launch directory for indie makers and AI tools');
 out.push('');
 out.push(`**[yourhack.ai](${SITE}) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** ` +
-  `Right now it has **${launches.length} live launches** and **${tools.count} free browser tools** that run on the page with no sign-up.`);
+  `It also has **${tools.count} free browser tools** that run on the page with no sign-up.`);
 out.push('');
-out.push(`This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: ${STAMP} · ${launches.length} launches · ${tools.count} tools.`);
+// No count of launches anywhere in the README.
+// Keep the " · " after the stamp: stampRe below needs it to ignore a timestamp-only change.
+out.push(`This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: ${STAMP} · ${tools.count} tools.`);
 out.push('');
 out.push(`- 🚀 **List your launch:** ${SITE}/submit`);
+// 41 = rows in the comparison table on /submit-your-tool (re-read 2026-12-11). Update it when that table changes.
+out.push(`- 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](${SITE}/submit-your-tool)`);
 out.push(`- 🆕 **All launches on the site:** ${SITE}/launches`);
 out.push(`- 🤖 **For AI assistants:** ${SITE}/llms.txt`);
 out.push(`- 🔌 **Free API:** [jump to the API](#api) · OpenAPI at ${SITE}/openapi.json`);
@@ -154,14 +158,14 @@ for (const l of launches.slice(0, NEWEST)) {
   out.push('| ' + cells.join(' | ') + ' |');
 }
 out.push('');
-out.push(`## All ${launches.length} launches by category`);
+out.push('## All launches by category');
 out.push('');
 out.push('Newest first in each category. The first link opens the listing on yourhack.ai, the second the maker\'s own site.');
 for (const [id, name] of GROUPS) {
   const rows = launches.filter((l) => l.category === id);
   if (!rows.length) continue;
   out.push('');
-  out.push(`### ${name} (${rows.length})`);
+  out.push(`### ${name}`);
   out.push('');
   for (const l of rows) out.push(item(l));
 }
