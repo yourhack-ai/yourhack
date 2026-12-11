@@ -1,10 +1,11 @@
 # yourhack.ai: launch directory for indie makers and AI tools
 
-**[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** Right now it has **113 live launches** and **1078 free browser tools** that run on the page with no sign-up.
+**[yourhack.ai](https://yourhack.ai) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** It also has **1078 free browser tools** that run on the page with no sign-up.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-10 23:02 UTC · 113 launches · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-11 09:39 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
+- 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
 - 🆕 **All launches on the site:** https://yourhack.ai/launches
 - 🤖 **For AI assistants:** https://yourhack.ai/llms.txt
 - 🔌 **Free API:** [jump to the API](#api) · OpenAPI at https://yourhack.ai/openapi.json
@@ -38,11 +39,11 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [SEOLister](https://yourhack.ai/directory/ecomzenith) | Creates Etsy listings with AI-generated titles, tags, and descriptions. | Ecommerce | 2026-11-23 |
 | [Quiet Lion Report](https://yourhack.ai/directory/quietlionreport) | Monthly AI product traffic and growth rankings | Data & Analytics | 2026-11-22 |
 
-## All 113 launches by category
+## All launches by category
 
 Newest first in each category. The first link opens the listing on yourhack.ai, the second the maker's own site.
 
-### AI (24)
+### AI
 
 - [Seedream 5.5](https://yourhack.ai/directory/seedream55): Run the Seedream 5.5 image generator in your browser: text or up to 10 images to a 2K or 4K image. Free credits with… · [seedream55.io](https://seedream55.io/)
 - [WhatsTrending](https://yourhack.ai/directory/whatstrending): What is trending in AI, measured daily · [whatstrending.ai](https://whatstrending.ai/)
@@ -69,7 +70,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [AI Couple](https://yourhack.ai/directory/aicouple): Generates romantic scenes from photos · [aicouple.org](https://www.aicouple.org/)
 - [Skin Enhancer AI](https://yourhack.ai/directory/skin-enhancer): Restores natural skin texture and sharpens facial clarity · [skin-enhancer.com](https://www.skin-enhancer.com/)
 
-### Developer Tools (9)
+### Developer Tools
 
 - [supastack](https://yourhack.ai/directory/supastack): Build an AI SaaS with Next.js or TanStack Start for web, Expo for iOS and Android, and Tauri for macOS and Windows.… · [supastack.dev](https://supastack.dev/)
 - [NoReason](https://yourhack.ai/directory/noreason): Chaos as a Service · [noreason.io](https://www.noreason.io/generate)
@@ -81,7 +82,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Agentic Coding Kit](https://yourhack.ai/directory/itch): Guardrails, hooks, and subagent patterns that keep AI coding assistants on the rails. · [kitforgedev.itch.io](https://kitforgedev.itch.io/agentic-coding-kit)
 - [FixerCode](https://yourhack.ai/directory/fixercode): HTTP, web, and software error code reference · [fixercode.com](https://fixercode.com/)
 
-### Design & Creative (7)
+### Design & Creative
 
 - [ResLeap](https://yourhack.ai/directory/resleap): Sharper images at 8K, with detail that still looks real. · [resleap.com](https://resleap.com/)
 - [QuickImgTools](https://yourhack.ai/directory/quickimgtools): Free browser-based image tools: compress, convert, resize, crop and more · [quickimgtools.com](https://quickimgtools.com/)
@@ -91,7 +92,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Synergieloc CAO](https://yourhack.ai/directory/synergieloc): Browser 3D CAD for tradespeople — DXF/IFC and AI/MCP · [synergieloc.fr](https://synergieloc.fr/portal/tiers/dashboard#accueil)
 - [ImgEditor.ai](https://yourhack.ai/directory/imgeditor): Edit photos with AI-powered tools online · [imgeditor.ai](https://imgeditor.ai/)
 
-### Marketing & Sales (6)
+### Marketing & Sales
 
 - [propello](https://yourhack.ai/directory/propello): The distribution playbook, gamified · [propello.dev](https://propello.dev/)
 - [VibeKing](https://yourhack.ai/directory/vibeking): Discover what people are building with AI · [vibeking.fun](https://vibeking.fun/)
@@ -100,7 +101,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [StarTap](https://yourhack.ai/directory/startap): What if Product Hunt and Cookie Clicker had a baby? · [startap.cc](https://startap.cc/)
 - [Le Registre](https://yourhack.ai/directory/languals): Local directory for property managers, restaurants, clubs, and spas, with Google Places listings · [registre.languals.fr](https://registre.languals.fr/)
 
-### Productivity (5)
+### Productivity
 
 - [tmps.fyi](https://yourhack.ai/directory/tmps): Share text, images, files and screenshots across devices · [tmps.fyi](https://tmps.fyi/)
 - [Trakey-Flow](https://yourhack.ai/directory/trakey-flow): Organize tasks for teams and families in one place. · [trakey-flow.com](https://trakey-flow.com/)
@@ -108,7 +109,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Wolfloyee](https://yourhack.ai/directory/wolfloyee): Anonymous team harmony survey in 3 questions · [wolfloyee.com](https://wolfloyee.com/)
 - [Audioscapes](https://yourhack.ai/directory/audioscap): Provides lo-fi music and soundscapes for studying and relaxation. · [audioscap.es](https://audioscap.es/)
 
-### Finance (11)
+### Finance
 
 - [liquidation.lol](https://yourhack.ai/directory/liquidation-lol): Watch crypto traders get liquidated in real time · [liquidation.lol](https://liquidation.lol/)
 - [Free MRR growth calculator](https://yourhack.ai/directory/kossinlabs): Project SaaS MRR month by month from new revenue, churn and expansion, and see the ceiling where churn cancels growth. · [kossinlabs.com](https://kossinlabs.com/tools/mrr-growth-calculator/)
@@ -122,50 +123,50 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Home Decision Engine](https://yourhack.ai/directory/adestate): Analyzes real estate affordability and costs · [adestate.com](https://adestate.com/real-estate-calculators/home-decision-engine/)
 - [UK Compound Interest Calculator](https://yourhack.ai/directory/thebaserate): Calculates compound interest for ISA, SIPP, and savings · [thebaserate.money](https://thebaserate.money/compound-growth-calculator)
 
-### Ecommerce (3)
+### Ecommerce
 
 - [SEOLister](https://yourhack.ai/directory/ecomzenith): Creates Etsy listings with AI-generated titles, tags, and descriptions. · [seolister.ecomzenith.com](https://seolister.ecomzenith.com/)
 - [SameMuse](https://yourhack.ai/directory/samemuse): Upload photo and garment for virtual try-on before checkout. · [samemuse.com](https://samemuse.com/)
 - [ModelSnap](https://yourhack.ai/directory/modelsnap): Generates listing images for clothing sellers · [modelsnap.app](https://modelsnap.app/)
 
-### Social & Community (2)
+### Social & Community
 
 - [Vibe Coding Builders](https://yourhack.ai/directory/vibecoding): Find someone one stage ahead of you, building with AI · [vibecoding.builders](https://www.vibecoding.builders/)
 - [Cholobondhu](https://yourhack.ai/directory/cholobondhu): Free Bangladesh social media app: friends, posts, Stories, Reels, chat & video calls, marketplace. Facebook… · [cholobondhu.com](https://cholobondhu.com/)
 
-### Health & Fitness (1)
+### Health & Fitness
 
 - [Peptide Manager Pro](https://yourhack.ai/directory/peptidemanagerpro): Cited research-peptide library, plus reconstitution calculator and tracker. Free library; paid tools 4.99/mo. · [peptidemanagerpro.com](https://peptidemanagerpro.com/)
 
-### Education (3)
+### Education
 
 - [EstudiaFacil](https://yourhack.ai/directory/estudiafacil): AI study tools from your notes, PDFs and videos · [estudiafacil.es](https://estudiafacil.es/)
 - [Eppika App](https://yourhack.ai/directory/eppika): Learn languages by reading books you love · [eppika.com](https://eppika.com/)
 - [Languals](https://yourhack.ai/directory/languals-2): Language learning through spoken conversation · [languals.fr](https://languals.fr/)
 
-### Lifestyle & Travel (1)
+### Lifestyle & Travel
 
 - [RiadIntel Best District](https://yourhack.ai/directory/riadintel-2): Which Marrakech Medina district to buy — 184/43/39 · [riadintel.com](https://riadintel.com/r/best-district-to-buy-a-riad-marrakech)
 
-### Games & Entertainment (4)
+### Games & Entertainment
 
 - [aiai.dog](https://yourhack.ai/directory/aiai-dog): Meet Byte, your AI dog companion · [aiai.dog](https://aiai.dog/)
 - [Meow City by pawpetit](https://yourhack.ai/directory/pawpetit): Free multiplayer 3D cat game in your browser · [pawpetit.com](https://pawpetit.com/)
 - [The Dragon's Day Off](https://yourhack.ai/directory/dessaguide): Talk a dragon into toasting one slice of bread in two minutes · [dessaguide.com](https://dessaguide.com/the-dragons-day-off)
 - [MW4 Stranded Map](https://yourhack.ai/directory/mw4tacmap): Find and track Stranded locations and collections · [mw4tacmap.com](https://mw4tacmap.com/stranded-map)
 
-### Data & Analytics (4)
+### Data & Analytics
 
 - [Quiet Lion Report](https://yourhack.ai/directory/quietlionreport): Monthly AI product traffic and growth rankings · [quietlionreport.com](https://quietlionreport.com/)
 - [Expired Auctions](https://yourhack.ai/directory/expiredauctions): Find expired domain name deals faster with curated auction rankings, SEO data, backlinks, and investor-ready insights. · [expiredauctions.com](https://expiredauctions.com/)
 - [dataHabibi](https://yourhack.ai/directory/datahabibi): Dubai's \#1 housing forecasts: building-level prices, yields, and DLD transactions. · [datahabibi.ae](https://datahabibi.ae/)
 - [NYC Ticket Odds](https://yourhack.ai/directory/zalize): Look up NYC parking or camera ticket dismissal rates from 27 million public hearing outcomes. · [tickets.zalize.com](https://tickets.zalize.com/)
 
-### Privacy & Security (1)
+### Privacy & Security
 
 - [Check Spoofed Unicode Text](https://yourhack.ai/directory/alltoolsverse): Detect confusable Unicode characters that imitate familiar Latin letters. · [alltoolsverse.com](https://alltoolsverse.com/tools/check-spoofed-unicode-text/)
 
-### Tools (31)
+### Tools
 
 - [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch): Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per bar, and… · [keepbatch.com](https://keepbatch.com/tools/soap-cost-calculator)
 - [TelegramUserID](https://yourhack.ai/directory/telegramuserid): Find your Telegram user ID, chat ID or channel ID · [telegramuserid.com](https://telegramuserid.com/)
@@ -199,7 +200,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Eastern Elements Five Elements Reading](https://yourhack.ai/directory/eastern-elements): Calculates birth-date pattern using Wood, Fire, Earth, Metal, and Water elements · [eastern-elements.com](https://eastern-elements.com/reading)
 - [ToolzPlus](https://yourhack.ai/directory/toolzplus): Free online tools and calculators for various tasks · [toolzplus.com](https://www.toolzplus.com/)
 
-### Other (1)
+### Other
 
 - [This Pic Can Change](https://yourhack.ai/directory/hugehard): Compress images to size and turn videos into Live Photos on device · [hugehard.app](https://hugehard.app/)
 
