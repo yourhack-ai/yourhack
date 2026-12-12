@@ -1,6 +1,6 @@
 # 1078 free browser tools on yourhack.ai
 
-Synced from https://yourhack.ai/api/tools. Every tool runs in your browser, no sign-up. Back to the [README](./README.md).
+Synced from https://yourhack.ai/api/tools. Every tool runs in your browser, no sign-up. Back to the [launch list](./LAUNCHES.md).
 
 ## Launch Toolkit (28)
 

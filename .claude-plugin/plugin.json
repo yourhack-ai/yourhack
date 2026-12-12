@@ -1,0 +1,13 @@
+{
+  "name": "launch",
+  "version": "0.1.0",
+  "description": "Launch my project: checks your live site for what launch sites reject, picks five launch sites that fit from a dated public comparison, writes paste-ready copy for each, and saves LAUNCH.md. Powered by yourhack.ai.",
+  "author": {
+    "name": "yourhack.ai",
+    "url": "https://yourhack.ai"
+  },
+  "homepage": "https://github.com/yourhack-ai/launch-skill",
+  "repository": "https://github.com/yourhack-ai/launch-skill",
+  "license": "MIT",
+  "keywords": ["launch", "product-launch", "launch-sites", "directories", "side-project", "indie-maker", "marketing", "skill"]
+}

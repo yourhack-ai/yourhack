@@ -1,7 +1,8 @@
 // Syncs this repo with the live yourhack.ai site (run by .github/workflows/sync.yml every 6 hours).
 //
 // Reads only public endpoints: /api/directory (launches), /api/tools, /api/categories, /openapi.json.
-// Writes README.md, TOOLS.md, launches.json, catalog.json and openapi.json.
+// Writes LAUNCHES.md, TOOLS.md, launches.json, catalog.json and openapi.json.
+// README.md is the launch skill's README, written by hand: this script never writes it.
 //
 // Safety: if the site is down, a feed is malformed or empty, or a count drops by more than 25% since
 // the last sync, it writes NOTHING and exits 1 (the Action run shows as failed). If nothing changed,
@@ -122,12 +123,14 @@ const catCount = cats.categories.filter((c) => c.toolCount > 0);
 const item = (l) => `- [${md(l.name, 80)}](${l.url})${l.tagline ? ': ' + md(l.tagline) : ''} · [${md(host(l.externalUrl), 60)}](${l.externalUrl})`;
 
 const out = [];
-out.push('# yourhack.ai: launch directory for indie makers and AI tools');
+out.push('# Launches on yourhack.ai');
 out.push('');
 out.push(`**[yourhack.ai](${SITE}) is a free launch directory: indie makers and AI builders list what they shipped, and people find it.** ` +
   `It also has **${tools.count} free browser tools** that run on the page with no sign-up.`);
 out.push('');
-// No count of launches anywhere in the README.
+out.push('The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.');
+out.push('');
+// No count of launches anywhere in this file.
 // Keep the " · " after the stamp: stampRe below needs it to ignore a timestamp-only change.
 out.push(`This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: ${STAMP} · ${tools.count} tools.`);
 out.push('');
@@ -232,14 +235,14 @@ out.push('Snapshots in this repo, refreshed by the same sync: [launches.json](./
 out.push('');
 out.push('## License');
 out.push('');
-out.push('Code in this repo (the clients and the sync script) is MIT. Launch names, taglines and links belong to their makers.');
+out.push('Code in this repo (the launch skill, the clients and the sync script) is MIT. Launch names, taglines and links belong to their makers.');
 out.push('');
-const readme = out.join('\n');
+const launchesMd = out.join('\n');
 
 const t = [];
 t.push(`# ${tools.count} free browser tools on yourhack.ai`);
 t.push('');
-t.push(`Synced from ${SITE}/api/tools. Every tool runs in your browser, no sign-up. Back to the [README](./README.md).`);
+t.push(`Synced from ${SITE}/api/tools. Every tool runs in your browser, no sign-up. Back to the [launch list](./LAUNCHES.md).`);
 const byCat = new Map();
 for (const r of toolRows) { if (!byCat.has(r.category)) byCat.set(r.category, []); byCat.get(r.category).push(r); }
 for (const c of cats.categories) {
@@ -253,8 +256,9 @@ for (const c of cats.categories) {
 t.push('');
 const toolsMd = t.join('\n');
 
+// README.md is not in this list on purpose (see the top of this file).
 const files = {
-  'README.md': readme,
+  'LAUNCHES.md': launchesMd,
   'TOOLS.md': toolsMd,
   'launches.json': JSON.stringify({ source: `${SITE}/api/directory`, count: launches.length, launches }, null, 2) + '\n',
   'catalog.json': JSON.stringify({ source: `${SITE}/api/tools`, count: tools.count, tools: tools.tools }, null, 2) + '\n',

@@ -1,0 +1,16 @@
+{
+  "name": "yourhack",
+  "owner": {
+    "name": "yourhack.ai"
+  },
+  "description": "Free skills for makers, by yourhack.ai.",
+  "plugins": [
+    {
+      "name": "launch",
+      "source": "./",
+      "description": "Launch my project: readiness check, five launch sites that fit, paste-ready copy, LAUNCH.md.",
+      "category": "productivity",
+      "tags": ["launch", "marketing", "side-project"]
+    }
+  ]
+}
