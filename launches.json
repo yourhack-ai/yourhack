@@ -1,7 +1,17 @@
 {
   "source": "https://yourhack.ai/api/directory",
-  "count": 114,
+  "count": 110,
   "launches": [
+    {
+      "id": "cpcpcbcb",
+      "name": "Cloud Clipboard",
+      "url": "https://yourhack.ai/directory/cpcpcbcb",
+      "externalUrl": "https://cpcpcbcb.com/",
+      "tagline": "Syncs text and images across devices",
+      "category": "productivity",
+      "listedAt": "2026-12-12",
+      "featured": false
+    },
     {
       "id": "fgiust",
       "name": "SameSame",
@@ -763,16 +773,6 @@
       "featured": false
     },
     {
-      "id": "riadintel-2",
-      "name": "RiadIntel Best District",
-      "url": "https://yourhack.ai/directory/riadintel-2",
-      "externalUrl": "https://riadintel.com/r/best-district-to-buy-a-riad-marrakech",
-      "tagline": "Which Marrakech Medina district to buy — 184/43/39",
-      "category": "lifestyle",
-      "listedAt": "2026-09-19",
-      "featured": false
-    },
-    {
       "id": "utilovo",
       "name": "Utilovo",
       "url": "https://yourhack.ai/directory/utilovo",
@@ -833,32 +833,12 @@
       "featured": false
     },
     {
-      "id": "garmentcostlab",
-      "name": "Garment Cost Lab",
-      "url": "https://yourhack.ai/directory/garmentcostlab",
-      "externalUrl": "https://garmentcostlab.com/",
-      "tagline": "Estimates fabric consumption, production cost, and pricing for apparel manufacturing",
-      "category": "finance",
-      "listedAt": "2026-09-09",
-      "featured": false
-    },
-    {
       "id": "itch",
       "name": "Agentic Coding Kit",
       "url": "https://yourhack.ai/directory/itch",
       "externalUrl": "https://kitforgedev.itch.io/agentic-coding-kit",
       "tagline": "Guardrails, hooks, and subagent patterns that keep AI coding assistants on the rails.",
       "category": "developer",
-      "listedAt": "2026-09-08",
-      "featured": false
-    },
-    {
-      "id": "riadintel",
-      "name": "RiadIntel",
-      "url": "https://yourhack.ai/directory/riadintel",
-      "externalUrl": "https://riadintel.com/r/fifa-2030-marrakech-riad-investment",
-      "tagline": "Marrakech riad comps and underpricing signals for investors",
-      "category": "finance",
       "listedAt": "2026-09-08",
       "featured": false
     },
@@ -950,16 +930,6 @@
       "tagline": "Detect confusable Unicode characters that imitate familiar Latin letters.",
       "category": "privacy",
       "listedAt": "2026-08-26",
-      "featured": false
-    },
-    {
-      "id": "toolton",
-      "name": "Percentage Calculator",
-      "url": "https://yourhack.ai/directory/toolton",
-      "externalUrl": "https://toolton.github.io/tools/percentage-calculator/",
-      "tagline": "Calculates percentages, increases, and decreases.",
-      "category": "tools",
-      "listedAt": "2026-08-25",
       "featured": false
     },
     {
@@ -1080,16 +1050,6 @@
       "tagline": "Restores natural skin texture and sharpens facial clarity",
       "category": "ai",
       "listedAt": "2026-07-30",
-      "featured": false
-    },
-    {
-      "id": "warpnav",
-      "name": "WarpNav Tools (曲速工具站)",
-      "url": "https://yourhack.ai/directory/warpnav",
-      "externalUrl": "https://t.warpnav.com/",
-      "tagline": "55 free, privacy-first browser tools for developers and everyday tasks",
-      "category": "tools",
-      "listedAt": "2026-07-29",
       "featured": false
     },
     {

@@ -4,7 +4,7 @@
 
 The main thing in this repo is the [launch skill](./README.md) for Claude Code. This page is the launch list, kept in sync with the site.
 
-This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-12 04:20 UTC · 1078 tools.
+This repo is synced from the live site every 6 hours by [a GitHub Action](./.github/workflows/sync.yml). Last change synced: 2026-12-12 09:44 UTC · 1078 tools.
 
 - 🚀 **List your launch:** https://yourhack.ai/submit
 - 🧭 **Where to launch your side project:** [a free comparison of 41 launch sites](https://yourhack.ai/submit-your-tool)
@@ -21,6 +21,7 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 
 | Launch | What it is | Category | Listed |
 | ------ | ---------- | -------- | ------ |
+| [Cloud Clipboard](https://yourhack.ai/directory/cpcpcbcb) | Syncs text and images across devices | Productivity | 2026-12-12 |
 | [SameSame](https://yourhack.ai/directory/fgiust) | Find similar products by image on Amazon, Temu, AliExpress and eBay | Ecommerce | 2026-12-11 |
 | [EstudiaFacil](https://yourhack.ai/directory/estudiafacil) | AI study tools from your notes, PDFs and videos | Education | 2026-12-10 |
 | [Soap Cost Calculator by KeepBatch](https://yourhack.ai/directory/keepbatch) | Free soap cost calculator. Enter the oils, fragrance, and packaging in a batch to see the materials cost per… | Tools | 2026-12-06 |
@@ -40,7 +41,6 @@ No Featured week is running right now. [Feature a launch](https://yourhack.ai/fe
 | [AiToolsList.Tools](https://yourhack.ai/directory/aitoolslist) | Curated directory of AI tools, SaaS products, and productivity software | AI | 2026-11-30 |
 | [NoReason](https://yourhack.ai/directory/noreason) | Chaos as a Service | Developer Tools | 2026-11-26 |
 | [Average and Standard Deviation Calculator](https://yourhack.ai/directory/avgsd) | Calculate mean, sample and population SD, and variance | Tools | 2026-11-26 |
-| [SEOLister](https://yourhack.ai/directory/ecomzenith) | Creates Etsy listings with AI-generated titles, tags, and descriptions. | Ecommerce | 2026-11-23 |
 
 ## All launches by category
 
@@ -106,6 +106,7 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 
 ### Productivity
 
+- [Cloud Clipboard](https://yourhack.ai/directory/cpcpcbcb): Syncs text and images across devices · [cpcpcbcb.com](https://cpcpcbcb.com/)
 - [tmps.fyi](https://yourhack.ai/directory/tmps): Share text, images, files and screenshots across devices · [tmps.fyi](https://tmps.fyi/)
 - [Trakey-Flow](https://yourhack.ai/directory/trakey-flow): Organize tasks for teams and families in one place. · [trakey-flow.com](https://trakey-flow.com/)
 - [HireFlow](https://yourhack.ai/directory/hireflow): Free ATS resume checker with instant score, no signup · [hireflow.net](https://hireflow.net/)
@@ -118,8 +119,6 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Free MRR growth calculator](https://yourhack.ai/directory/kossinlabs): Project SaaS MRR month by month from new revenue, churn and expansion, and see the ceiling where churn cancels growth. · [kossinlabs.com](https://kossinlabs.com/tools/mrr-growth-calculator/)
 - [SnapPChart](https://yourhack.ai/directory/snappchart): AI that grades your trading chart before you enter · [snappchart.app](https://www.snappchart.app/)
 - [A777AA Vehicle Cost Calculator](https://yourhack.ai/directory/a777aa): Estimate vehicle cost and margin from the expenses you enter · [a777aa.ru](https://a777aa.ru/static/downloads/kalkulyator-sebestoimosti-avto.html)
-- [Garment Cost Lab](https://yourhack.ai/directory/garmentcostlab): Estimates fabric consumption, production cost, and pricing for apparel manufacturing · [garmentcostlab.com](https://garmentcostlab.com/)
-- [RiadIntel](https://yourhack.ai/directory/riadintel): Marrakech riad comps and underpricing signals for investors · [riadintel.com](https://riadintel.com/r/fifa-2030-marrakech-riad-investment)
 - [Compost Interest Calculator](https://yourhack.ai/directory/calcula-2): Calculates compound interest for investments · [calcula.it](https://calcula.it/calcolatore-interesse-composto)
 - [Calcula.it](https://yourhack.ai/directory/calcula): Financial calculators and formulas for savings, loans, and investments · [calcula.it](https://calcula.it/)
 - [Deemzo](https://yourhack.ai/directory/deemzo): Evaluate fixed-price projects by combining contract value, external costs, estimated work, availability, minimum rate… · [deemzo.com](https://deemzo.com/)
@@ -147,10 +146,6 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [EstudiaFacil](https://yourhack.ai/directory/estudiafacil): AI study tools from your notes, PDFs and videos · [estudiafacil.es](https://estudiafacil.es/)
 - [Eppika App](https://yourhack.ai/directory/eppika): Learn languages by reading books you love · [eppika.com](https://eppika.com/)
 - [Languals](https://yourhack.ai/directory/languals-2): Language learning through spoken conversation · [languals.fr](https://languals.fr/)
-
-### Lifestyle & Travel
-
-- [RiadIntel Best District](https://yourhack.ai/directory/riadintel-2): Which Marrakech Medina district to buy — 184/43/39 · [riadintel.com](https://riadintel.com/r/best-district-to-buy-a-riad-marrakech)
 
 ### Games & Entertainment
 
@@ -193,14 +188,12 @@ Newest first in each category. The first link opens the listing on yourhack.ai, 
 - [Utility Tools](https://yourhack.ai/directory/orangescar03): Free online calculators and utility tools · [orangescar03.github.io](https://orangescar03.github.io/utility-tools/)
 - [Bottleneck Calculator](https://yourhack.ai/directory/thebotleneckcalculator): Check CPU, GPU, and RAM performance instantly · [thebotleneckcalculator.com](https://thebotleneckcalculator.com/)
 - [Kalcify Free Calculator Embeds](https://yourhack.ai/directory/kalcify): Embed 56 responsive calculators with one script tag · [kalcify.org](https://kalcify.org/embed-calculators/)
-- [Percentage Calculator](https://yourhack.ai/directory/toolton): Calculates percentages, increases, and decreases. · [toolton.github.io](https://toolton.github.io/tools/percentage-calculator/)
 - [Calculator Campus](https://yourhack.ai/directory/calculatorcampus): Public catalog of online calculators with formulas and examples · [calculatorcampus.com](https://www.calculatorcampus.com/)
 - [2026 Army WHtR Calculator](https://yourhack.ai/directory/calculatorqueen-3): Calculates U.S. Army waist-to-height ratio with .550 boundary · [calculatorqueen.com](https://calculatorqueen.com/calculators/army-body-fat-calculator)
 - [Crafting Expected Value Calculator](https://yourhack.ai/directory/calculatorqueen-2): Compares recipe profitability with break-even and expected-value results. · [calculatorqueen.com](https://calculatorqueen.com/calculators/the-forge-calculator)
 - [Time to Decimal Calculator](https://yourhack.ai/directory/calculatorqueen): Converts hours, minutes, and seconds to decimal hours and minutes. · [calculatorqueen.com](https://calculatorqueen.com/calculators/time-to-decimal-calculator)
 - [SupaTools.AI](https://yourhack.ai/directory/supatools): Free online tools for image, text, developer, and audio tasks · [supatools.ai](https://supatools.ai/)
 - [Crypto Value Calculator](https://yourhack.ai/directory/crypto-value-calculator): Converts cryptocurrency to real consumer electronics prices · [crypto-value-calculator.vercel.app](https://crypto-value-calculator.vercel.app/)
-- [WarpNav Tools (曲速工具站)](https://yourhack.ai/directory/warpnav): 55 free, privacy-first browser tools for developers and everyday tasks · [t.warpnav.com](https://t.warpnav.com/)
 - [Eastern Elements Five Elements Reading](https://yourhack.ai/directory/eastern-elements): Calculates birth-date pattern using Wood, Fire, Earth, Metal, and Water elements · [eastern-elements.com](https://eastern-elements.com/reading)
 - [ToolzPlus](https://yourhack.ai/directory/toolzplus): Free online tools and calculators for various tasks · [toolzplus.com](https://www.toolzplus.com/)
 
