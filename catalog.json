@@ -1325,7 +1325,7 @@
       "name": "Placeholder Photo URL Builder",
       "category": "developer",
       "url": "https://yourhack.ai/picsum-url-builder",
-      "description": "Free Lorem Picsum URL builder. Configure width, height, grayscale, blur and a seed to generate ready-to-use random placeholder photo URLs for mockups. Private.",
+      "description": "Build Lorem Picsum image URLs (picsum.photos) for any size: a random photo each load, or add a seed for the same photo every time. Grayscale and blur too.",
       "keywords": [
         "lorem picsum",
         "picsum url builder",
@@ -5577,7 +5577,7 @@
       "name": "Airdrop Value Calculator",
       "category": "crypto",
       "url": "https://yourhack.ai/airdrop-value-calculator",
-      "description": "Free crypto airdrop value calculator. Enter tokens received and token price to see your airdrop value, plus per wallet value across multiple wallets.",
+      "description": "How much is your airdrop worth? Enter the tokens you received and the token price to see the total value, plus the value per wallet if you farmed it on several.",
       "keywords": [
         "airdrop value calculator",
         "crypto airdrop calculator",
@@ -5955,7 +5955,7 @@
       "name": "Week of the Month Finder",
       "category": "datetime",
       "url": "https://yourhack.ai/week-of-month-finder",
-      "description": "Find which week of the month a date falls in and which occurrence of that weekday it is, like the second Tuesday or the last Friday.",
+      "description": "See which week of the month today (or any date) is in, and whether it is the 1st, 2nd, 3rd, 4th or last Monday, Wednesday or Friday of the month.",
       "keywords": [
         "week of the month",
         "which week of month",
@@ -9018,7 +9018,7 @@
       "name": "Pass or Fail Grade Calculator",
       "category": "education",
       "url": "https://yourhack.ai/pass-fail-calculator",
-      "description": "Check if your score passes and how far you are from the passing mark. Free pass or fail calculator with a custom passing threshold for any test.",
+      "description": "Did you pass? Enter your score and the passing mark in percent (any cutoff, not just 60%) to see pass or fail and how far above or below the line you are.",
       "keywords": [
         "pass fail calculator",
         "passing grade calculator",
@@ -11791,7 +11791,7 @@
       "name": "Headshot Percentage Calculator",
       "category": "gaming",
       "url": "https://yourhack.ai/headshot-percentage-calculator",
-      "description": "Calculate your headshot percentage from headshots and total kills. Track aim precision across sessions instantly and privately in your browser.",
+      "description": "Enter your headshot kills and total kills (for example 127 out of 199) to get your headshot percentage at once. Works for any shooter, right in your browser.",
       "keywords": [
         "headshot percentage calculator",
         "headshot ratio",
@@ -11917,7 +11917,7 @@
       "name": "Gacha Pity Calculator",
       "category": "gaming",
       "url": "https://yourhack.ai/gacha-pity-calculator",
-      "description": "Track how many gacha pulls until pity and the currency needed. Enter pity count, current pulls and cost to plan your next banner in your browser.",
+      "description": "How much currency do you need to hit pity? Enter the pity count, the pulls you have done and the cost per pull to see the pulls left and the currency you need.",
       "keywords": [
         "gacha pity calculator",
         "pity counter",
@@ -13856,7 +13856,7 @@
       "name": "Baby Formula Mixing Calculator",
       "category": "baby",
       "url": "https://yourhack.ai/formula-mixing-calculator",
-      "description": "Free baby formula mixing calculator. Work out how many scoops of powder and how much water you need for a target bottle size at the standard 1 scoop per 2 ounces ratio.",
+      "description": "How many scoops for your bottle? Enter the bottle size (oz or ml) to get the scoops and water you need, at the usual 1 scoop per 2 oz. Check your tin.",
       "keywords": [
         "formula mixing calculator",
         "formula scoops per ounce",
